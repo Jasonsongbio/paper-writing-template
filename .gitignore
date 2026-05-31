@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.pyc
+*.egg-info/
+venv/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# 输出文件（自动生成，保留空目录）
+# 不要提交 draft_v1+.docx 等自动生成的文件
+# 这些由 AI 在工作中自动生成
+draft_v[1-9].docx
+draft_v[1-9].md
+
+# 大文件（按需提交）
+*.pdf
+*.docx
+*.pptx
+*.xlsx
+
+# 本地配置
+settings.local.json
